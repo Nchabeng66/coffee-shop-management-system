@@ -1,29 +1,30 @@
 # Group contributions and GitHub workflow
 
-> Fill this in with what each member **actually** did. The lecturer will compare it with the GitHub history (commits, pull requests, reviews), so make sure each member commits their own work from their own GitHub account.
+> The responsibilities below are assignments, not evidence of completed work. Record each member's actual contribution, branch, pull request, and reviewer in the log after the work is done.
 
 ## Team
 
-| Member | Student number | GitHub username | Main responsibility |
-|---|---|---|---|
-| | | | Backend: Express API, validation |
-| | | | Database: Redis design, persistence, tests |
-| | | | Frontend: customer site, cart, checkout |
-| | | | Frontend: staff dashboard, menu and order management |
-| | | | Deployment, documentation, testing |
+| Member | Assigned responsibility |
+|---|---|
+| Andrias Nchabeng | Group lead; coordinate integration, deployment, and final end-to-end demonstration |
+| Moseli Motopi | Review backend API validation and add focused API tests for real edge cases |
+| Ts'epo Nthlane | Verify Redis records and persistence after a backend restart; document the results |
+| Paballo Nkone | Test the customer menu, cart, and checkout on mobile; fix any issues found |
+| Monyane Ntlama | Test staff login, menu management, and order-status workflow; fix any issues found |
+| Mahlape Ntoko | Verify and improve installation, API, and deployment documentation |
+| Malefu Motlalehi | Test the dashboard summaries and prepare demonstration screenshots and evidence |
 
 ## Contribution log
 
 | Member | Feature / task | Branch | Pull request | Reviewed by |
 |---|---|---|---|---|
-| | Redis connection and key design | `feature/database` | #1 | |
-| | Menu REST API | `feature/backend` | #2 | |
-| | Orders API + server-side totals | `feature/backend` | #3 | |
-| | Staff authentication | `feature/auth` | #4 | |
-| | Customer menu, cart, checkout | `feature/frontend` | #5 | |
-| | Staff dashboard | `feature/dashboard` | #6 | |
-| | Tests | `feature/testing` | #7 | |
-| | Deployment and README | `docs/deployment` | #8 | |
+| Andrias Nchabeng | | | | |
+| Moseli Motopi | | | | |
+| Ts'epo Nthlane | | | | |
+| Paballo Nkone | | | | |
+| Monyane Ntlama | | | | |
+| Mahlape Ntoko | | | | |
+| Malefu Motlalehi | | | | |
 
 ## Branch strategy
 
